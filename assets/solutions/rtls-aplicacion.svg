@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <defs><radialGradient id="bg"><stop stop-color="#205779"/><stop offset="1" stop-color="#061d35"/></radialGradient><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" stroke="#75b9d1" stroke-opacity=".16"/></pattern></defs>
+  <path d="M0 0h600v360H0z" fill="url(#bg)"/><rect x="56" y="48" width="488" height="264" rx="19" fill="#092a44" stroke="#3e7997"/><rect x="76" y="68" width="448" height="224" rx="10" fill="url(#g)"/>
+  <g stroke="#80c0d4" stroke-opacity=".45" stroke-width="3"><path d="M95 102h114v55H95zm0 95h114v53H95zm304-95h102v55H399zm0 95h102v53H399z"/><path d="M118 102v55m26-55v55m28-55v55m-54 40v53m26-53v53m28-53v53m250-148v55m26-55v55m28-55v55m-54 40v53m26-53v53m28-53v53"/></g>
+  <path d="M245 235h111v-105" stroke="#50cce8" stroke-width="2" stroke-dasharray="7 8" opacity=".75"/>
+  <g stroke="#00b8e5"><circle cx="308" cy="179" r="52" opacity=".25"/><circle cx="308" cy="179" r="36" opacity=".46"/><circle cx="308" cy="179" r="22" opacity=".75"/></g><circle cx="308" cy="179" r="10" fill="#91eeff"/><circle cx="245" cy="235" r="8" fill="#36c6e4"/><circle cx="356" cy="130" r="8" fill="#36c6e4"/>
+</svg>

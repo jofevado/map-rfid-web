@@ -1,0 +1,45 @@
+.map-hero-visual img, .split-photo, .hero-image, .hero-media img,
+.official-hero-art img, .implementation-photo img,
+.rtls-hero-visual > img, .rtls-application > img, .home-service-image {
+  object-fit: contain;
+  object-position: center;
+}
+.map-hero-visual { background: #0a263d; }
+.implementation-photo, .rtls-hero-visual { background: #09243b; }
+.hero-media img { animation: none; }
+.rtls-hero-visual, .solution-item:nth-child(4n+3) .solution-figure { clip-path: none; }
+.rtls-application { height: auto; background: #041c34; }
+.rtls-application > img { display: block; height: clamp(230px, 28vw, 345px); }
+.rtls-application:hover > img { transform: none; }
+.rtls-application::after { display: none; }
+.rtls-application > div { position: static; max-width: none; padding: 20px; }
+.case-photo, .case-image .phone-shadow { --phone-outline: polygon(
+  2% 7%, 3% 5%, 5% 3%, 8% 2%, 11% 1%, 16% 1%, 26% 1.7%,
+  76% 5.8%, 82% 7%, 86% 8.8%, 89% 11%, 90% 15%,
+  97.5% 91%, 97.5% 93%, 96.5% 95%, 94% 96%, 90% 97%,
+  13% 98.6%, 9% 98%, 6% 97%, 3.5% 95%, 2.2% 92%, 2% 12%
+); }
+.case-photo img, .phone-shadow img { clip-path: var(--phone-outline); }
+.case-image .phone-shadow, .case-study .case-image:hover .phone-shadow { transform: none; }
+
+.home-solution-photo, .solution-card-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+.need-card:has(.home-solution-photo) .solution-icon,
+.solution:has(.solution-card-photo) .solution-icon { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) {
+    animation: map-page-out 105ms ease-out both;
+  }
+  ::view-transition-new(root) {
+    animation: map-page-in 155ms ease-out 35ms both;
+  }
+}
+@keyframes map-page-out { to { opacity: 0; } }
+@keyframes map-page-in { from { opacity: 0; } }

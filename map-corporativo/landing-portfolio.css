@@ -1,0 +1,63 @@
+#equipos-rfid, #marcas-rfid { scroll-margin-top: 6rem; }
+.map-equipment { padding-block: clamp(3.25rem, 7vw, 6rem); background: linear-gradient(137deg,#edf7fb,#fff 70%); }
+.map-equipment h2, .map-portfolio-brands h2 { margin: .5rem 0 .75rem; font-size: clamp(1.8rem,4.2vw,3.5rem); line-height: 1.13; letter-spacing: -.035em; color: #09253d; }
+.map-equipment-lead, .map-portfolio-head p:not(.eyebrow) { max-width: 43rem; margin: 0; color: #3f586b; font-size: 1rem; line-height: 1.65; }
+.map-gear-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(.75rem,1.7vw,1.5rem); margin: clamp(1.5rem,4vw,2.6rem) 0 0; padding: 0; list-style: none; }
+.map-gear-grid li { background: #fff; border: 1px solid #d4e5ee; border-radius: .8rem; overflow: hidden; }
+.map-gear-grid img { display: block; width: 100%; height: clamp(6.5rem,11vw,9rem); padding: .75rem 1rem .25rem; object-fit: contain; }
+.map-gear-grid li div { padding: .875rem 1.1rem 1.25rem; }
+.map-gear-grid h3 { margin: 0 0 .4rem; font-size: 1rem; color: #09253d; }
+.map-gear-grid p { margin: 0; color: #3f586b; font-size: .94rem; line-height: 1.5; }
+.map-portfolio-brands { background: #fff; padding-block: clamp(2.75rem,6vw,5rem); }
+.map-portfolio-head { display: flex; align-items: end; justify-content: space-between; gap: 1.25rem; flex-wrap: wrap; }
+.map-portfolio-head .button { background: #092c49; color: #fff; text-decoration: none; }
+.map-portfolio-head .button:hover, .map-portfolio-head .button:focus-visible { background: #12557b; color: #fff; }
+.map-brand-viewport { margin-top: clamp(1.5rem,4vw,2.5rem); overflow: hidden; }
+.map-brand-track { display: flex; }
+.map-brand-lane { display: flex; flex-wrap: wrap; justify-content: center; flex: 0 0 auto; width: 100%; list-style: none; gap: .75rem; margin: 0; padding: 0; }
+.map-brand-lane[aria-hidden] { display: none; }
+.map-brand-lane li { width: 10rem; min-height: 6.25rem; display: grid; place-content: center; justify-items: center; gap: .5rem; border-radius: .65rem; padding: .65rem .45rem; background: #fff; border: 1px solid #dce8ee; }
+.map-brand-lane img { width: 8.35rem; height: 2.55rem; object-fit: contain; display: block; }
+.map-brand-lane img[src$="/safeloc.svg"] { filter: brightness(0) saturate(100%) invert(15%) sepia(25%) saturate(1600%) hue-rotate(164deg); }
+.map-brand-lane span { color: #2a4357; font-size: .875rem; font-weight: 700; line-height: 1.25; text-align: center; }
+.map-portfolio-brands[data-motion="on"] .map-brand-track { width: max-content; animation: map-portfolio-loop 34s linear infinite; }
+.map-portfolio-brands[data-motion="on"] .map-brand-lane { width: auto; flex-wrap: nowrap; padding-inline-end: .75rem; }
+.map-portfolio-brands[data-motion="on"] .map-brand-lane[aria-hidden] { display: flex; }
+.map-brand-toggle { display: block; margin: .7rem 0 0 auto; border: 0; min-height: 2.75rem; color: #2a4357; background: transparent; cursor: pointer; font: inherit; font-size: .875rem; text-decoration: underline; }
+.map-brand-toggle[hidden] { display: none; }
+@keyframes map-portfolio-loop { to { transform: translateX(-50%); } }
+@media (max-width: 830px) { .map-gear-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 480px) { .map-gear-grid li div { padding-inline: .75rem; } .map-gear-grid h3 { font-size: .94rem; } .map-brand-lane li { width: 8.25rem; } .map-brand-lane img { width: 7rem; } }
+@media (prefers-reduced-motion: reduce) {
+  .map-portfolio-brands[data-motion="on"] .map-brand-track { animation: none; width: 100%; }
+  .map-portfolio-brands[data-motion="on"] .map-brand-lane { width: 100%; flex-wrap: wrap; padding-inline-end: 0; }
+  .map-portfolio-brands[data-motion="on"] .map-brand-lane[aria-hidden], .map-brand-toggle { display: none; }
+}
+
+/* Keep the full warehouse scene visible, including the portal and its load. */
+.hero.hero-rfid-full-photo {
+  min-height: max(555px, 41.66vw);
+  display: grid;
+  align-items: center;
+  background: #071724;
+}
+.hero-rfid-full-photo .hero-media { inset: 0; }
+.hero-rfid-full-photo .hero-media img {
+  display: block; width: 100%; height: 100%;
+  object-fit: contain; object-position: center;
+}
+.hero.hero-rfid-full-photo::after {
+  background: linear-gradient(90deg,#07172496 0%,#07172480 28%,#07172438 53%,transparent 70%),
+              linear-gradient(0deg,#0717248c 0%,transparent 19%);
+}
+.hero-rfid-full-photo .hero-content { width: 100%; padding-block: clamp(34px,3.5vw,70px) clamp(72px,5vw,104px); }
+@media (min-width: 981px) { .hero.hero-rfid-full-photo h1 { font-size: clamp(40px,4.05vw,68px); } }
+.hero-rfid-full-photo .hero-waves, .hero-rfid-full-photo .hero-signal { display: none; }
+@media (max-width: 980px) {
+  .hero.hero-rfid-full-photo { display: block; min-height: auto; }
+  .hero.hero-rfid-full-photo::after { display: none; }
+  .hero-rfid-full-photo .hero-content { padding-block: 44px 30px; }
+  .hero-rfid-full-photo .hero-media { position: relative; inset: auto; z-index: 0; }
+  .hero-rfid-full-photo .hero-media img { height: auto; }
+  .hero-rfid-full-photo .hero-foot { position: relative; inset: auto; }
+}

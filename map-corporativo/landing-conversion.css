@@ -1,0 +1,16 @@
+.map-solution-inquiry { background: #e8f5fa; border-block: 1px solid #c5e7f0; }
+.map-solution-inquiry .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem 1.5rem; padding-block: 1.5rem; }
+.map-solution-inquiry p { margin: 0; color: #0b2841; font-weight: 700; font-size: clamp(1rem,2vw,1.25rem); max-width: 42ch; }
+.map-process-action { margin-block-start: 1.75rem; }
+.map-process-action a { white-space: normal; text-align: center; line-height: 1.35; }
+.map-anniversary-coverage { color: #ddf5ff; margin: 1.15rem 0 0; max-width: 58ch; font-size: 1rem; }
+.map-form-intro { color: #344c60; font-size: 1rem; line-height: 1.55; margin: 0 0 1.25rem; }
+.map-footer-email { font-size: .875rem; overflow-wrap: anywhere; }
+.map-floating-info { position: fixed; z-index: 25; inset: auto max(1rem,env(safe-area-inset-right)) max(1rem,env(safe-area-inset-bottom)) auto; display: inline-flex; align-items: center; gap: .55rem; padding: .8rem 1.1rem; min-height: 44px; border-radius: .65rem; background: #00badf; color: #071d37; box-shadow: 0 .4rem 1.25rem #061d4540; text-decoration: none; font-size: .9375rem; font-weight: 700; }
+.map-floating-info:hover { background: #76e6f9; }
+.map-floating-info:focus-visible { outline: 3px solid #072c4c; outline-offset: 3px; }
+.map-floating-info[hidden] { display: none; }
+@media (max-width: 580px) {
+  .map-floating-info { font-size: .875rem; padding: .65rem .875rem; }
+  .map-solution-inquiry .wrap { align-items: start; flex-direction: column; }
+}

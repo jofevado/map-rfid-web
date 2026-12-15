@@ -1,0 +1,38 @@
+/* Product-brand pages only. Preserve the catalog card artwork. */
+.catalog-brand-hero > .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 24%);
+  align-items: center;
+  column-gap: clamp(22px, 5vw, 76px);
+}
+.catalog-brand-copy { min-width: 0; }
+.catalog-brand-copy h1 { overflow-wrap: anywhere; }
+.catalog-brand-mark {
+  display: grid;
+  justify-items: end;
+  align-content: center;
+  justify-self: end;
+  width: min(100%, 252px);
+  margin: 0;
+  background: transparent;
+}
+.catalog-brand-mark img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 122px;
+  object-fit: contain;
+  object-position: right center;
+  filter: brightness(0) invert(1);
+}
+.catalog-brand-mark .knockout-white {
+  filter: url("/map-corporativo/catalogo-logos.svg#white-on-alpha");
+}
+@media (max-width: 640px) {
+  .catalog-brand-hero > .wrap { grid-template-columns: minmax(0, 1fr); row-gap: 22px; }
+  .catalog-brand-mark { width: min(47%, 158px); }
+  .catalog-brand-mark img { max-height: 72px; }
+}
+
+/* The source HID logo has a rounded tile; crop the tile perimeter. */
+.catalog-brand-mark .knockout-hid { clip-path: inset(10% 8%); }

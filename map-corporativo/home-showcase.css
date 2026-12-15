@@ -1,0 +1,74 @@
+.case-photo {
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(24px, 4.5vw, 56px);
+  background: radial-gradient(ellipse at 50% 48%, #1b5370, #092d4a 65%, #071e37);
+}
+.case-photo img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: clamp(310px, 33vw, 440px);
+  margin: 0;
+  object-fit: contain;
+}
+.brand-carousel-copy { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .brand-carousel { overflow: hidden; }
+  .brand-carousel .brand-carousel-track {
+    display: flex;
+    width: max-content;
+    animation: brand-carousel-scroll 34s linear infinite;
+  }
+  .brand-carousel .home-brand-grid {
+    display: flex;
+    flex: none;
+    gap: 12px;
+    padding: 4px 12px 4px 0;
+  }
+  .brand-carousel .catalog-brand-tile { width: clamp(144px, 15vw, 204px); flex: none; }
+  .brand-carousel:has(a:focus-visible) { overflow: visible; }
+  .brand-carousel:has(a:focus-visible) .brand-carousel-track {
+    display: block;
+    width: auto;
+    animation: none;
+  }
+  .brand-carousel:has(a:focus-visible) .home-brand-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(140px, 42%), 1fr));
+    padding: 4px;
+  }
+  .brand-carousel:has(a:focus-visible) .catalog-brand-tile { width: auto; }
+  .brand-carousel:has(a:focus-visible) .brand-carousel-copy { display: none; }
+}
+@media (max-width: 720px) {
+  .case-photo img { max-height: 330px; }
+}
+@keyframes brand-carousel-scroll {
+  to { transform: translateX(-50%); }
+}
+
+.trust-strip { isolation: isolate; }
+.trust-strip .client-carousel { mix-blend-mode: multiply; }
+.trust-strip .client-carousel-copy { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .client-carousel { overflow: hidden; }
+  .client-carousel-track {
+    display: flex;
+    width: max-content;
+    animation: brand-carousel-scroll 34s linear infinite;
+  }
+  .trust-strip .client-carousel .clients {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    flex: none;
+    width: max(calc(100vw - 64px), 770px);
+    max-width: 1240px;
+    gap: 0;
+  }
+  .trust-strip .client-carousel img {
+    width: min(76%, 120px);
+    justify-self: center;
+  }
+}

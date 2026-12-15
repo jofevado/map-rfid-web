@@ -1,0 +1,26 @@
+/* Home only: immersive, edge-to-edge RFID scene. */
+.map-hero { position: relative; isolation: isolate; overflow: hidden; background: #071724; }
+.map-hero-background { position: absolute; inset: 0; z-index: -2; }
+.map-hero-background img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 65% center; }
+.map-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(90deg, rgba(3,17,29,.65) 0%, rgba(3,17,29,.4) 36%, rgba(3,17,29,.06) 68%), linear-gradient(0deg, rgba(3,17,29,.25), transparent 40%); }
+.map-hero .map-hero-grid { display: flex; align-items: center; min-height: clamp(620px, 45vw, 790px); padding-block: 76px; }
+.map-hero-copy { width: min(57%, 680px); }
+.map-hero h1 { font-size: clamp(44px, 4.7vw, 72px); line-height: 1.08; letter-spacing: -.055em; }
+.map-hero .lead { max-width: 48ch; text-shadow: 0 1px 12px #061320; }
+.map-hero .actions { gap: 14px; }
+.map-hero .button-outline { background: rgba(3,17,29,.4); }
+.map-hero .button-outline:hover { background: white; }
+@media (max-width: 900px) {
+ .map-hero .map-hero-grid { min-height: 640px; padding-block: 60px; }
+ .map-hero-copy { width: min(70%, 590px); }
+ .map-hero::after { background: linear-gradient(90deg, #03111de8, #03111d80 60%, #03111d33); }
+}
+@media (max-width: 600px) {
+ .map-hero .map-hero-grid { min-height: 720px; align-items: flex-start; padding-block: 48px 210px; }
+ .map-hero-copy { width: 100%; }
+ .map-hero h1 { font-size: clamp(38px, 10.3vw, 55px); }
+ .map-hero .lead { font-size: 15px; line-height: 1.65; max-width: 42ch; }
+ .map-hero-background img { object-position: 76% center; }
+ .map-hero::after { background: linear-gradient(180deg, #03111de8 0%, #03111dc9 48%, #03111d35 85%, #03111d26); }
+ .map-hero .actions { align-items: flex-start; flex-direction: column; }
+}

@@ -1,0 +1,21 @@
+.map-spec { margin-top: .85rem; border-top: 1px solid #d9e2eb; padding-top: .65rem; text-align: left; overflow-wrap: anywhere; }
+.map-spec summary { width: fit-content; color: #074b90; cursor: pointer; line-height: 1.4; font-weight: 700; font-size: .875rem; padding: .42rem 0; }
+.map-spec summary:focus-visible { outline: 2px solid #186bc5; outline-offset: 3px; border-radius: 2px; }
+.map-spec-body { margin-top: .25rem; color: #263b4e; }
+.map-spec-body a { display: inline-block; margin-top: .35rem; }
+.map-spec-body dl { margin: .15rem 0 0; }
+.map-spec-body dt { font-weight: 700; margin-top: .5rem; }
+.map-spec-body dd { margin: .13rem 0 .35rem; }
+.solution .solution-card-photo[src*="pagoda"], .solution .solution-card-photo[src*="fs40-zebra"] { object-fit: contain; background: #fff; }
+.map-brady-logo { display: block; width: 132px; height: auto; margin-bottom: 1rem; background: #fff; border-radius: .3rem; padding: .42rem .65rem; }
+.map-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.solution .solution-card-photo[src*="atr7000"], .home-solution-photo.map-rtls-photo { object-position: 50% 34%; }
+@media (min-width: 961px) {
+  .needs-block .need-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+}
+.needs-block .home-solution-photo, .solution .solution-card-photo {
+  width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover;
+}
+.solution#activos .solution-card-photo, .need-card[href$="#activos"] .home-solution-photo {
+  object-fit: contain; background: #fff;
+}
